@@ -1,7 +1,7 @@
 # Aletheia Ageing War: Inhibit the Inhibitors
 
 Status: KNOWLEDGE-ONLY / RESEARCH PROJECT / NOT TREATMENT ADVICE  
-Version: 0.4  
+Version: 0.5  
 Created: 18 November 2026  
 Last evidence review: 29 November 2026 (joint-repair addition; prior cards retain their original review dates)  
 Scope: cellular senescence, inflammatory signalling, macrophage reprogramming, NAD metabolism, immune evasion, pancreatic cancer, and the risks of indiscriminate inhibition.  
@@ -274,6 +274,24 @@ EVIDENCE: preclinical mechanism and early human research; connections across age
 
 ---
 
+## WAR-REPAIR-003 | 15-PGDH, marrow, gut and neuromuscular maintenance — Go Walkabout
+
+**Evidence update: 29 November 2026.** A single bounded extension of WAR-REPAIR-001/002; not a treatment recommendation.
+
+- **2015:** PGDH inhibition improved haematopoietic recovery after transplantation and regeneration after colon/liver injury in mice: https://pubmed.ncbi.nlm.nih.gov/26068857/
+- **2022:** PGDH-deficient aged mice showed improved haematopoietic and gastrointestinal fitness: https://pubmed.ncbi.nlm.nih.gov/35587945/
+- **2023:** experimental denervation induced skeletal-muscle 15-PGDH; pharmacological inhibition improved neuromuscular synapse and strength recovery in mice: https://pubmed.ncbi.nlm.nih.gov/37820010/
+- **2025:** PGDH inhibition in aged mice improved transplantation recovery and reduced myeloid bias in secondary transplants: https://pubmed.ncbi.nlm.nih.gov/40608981/
+- **2026:** in obese mice treated with semaglutide, PGDH inhibition improved muscle repair and strength recovery after injury. No direct clinical inference for tirzepatide or humans: https://doi.org/10.1073/pnas.2606533123
+- **Counterevidence, November 2026:** excess COX–prostaglandin signalling promoted cellular senescence and impaired muscle recovery in a different experimental context. Do not maximise PGE2 globally: https://pmc.ncbi.nlm.nih.gov/articles/PMC13768205/
+- **NAD connection:** type-I 15-PGDH uses NAD+ as a redox cofactor, forming NADH; unlike CD38 it does not hydrolyse NAD+. Direction of any shared tissue-level causal relationship remains unknown: https://www.mdpi.com/1420-3049/31/23/4302
+- **Parallel gut repair:** microbial N-MNA supported NAD-linked intestinal stem-cell repair in flies and mice, with human-cell evidence. Distinct mechanism, not demonstrated to regulate HPGD: https://doi.org/10.1126/sciadv.aef2882
+- **Parallel muscle–joint mechanism:** semaglutide altered muscle mitochondrial glutamine metabolism in experimental OA: https://pubmed.ncbi.nlm.nih.gov/42305583/
+
+**Aletheia hypothesis:** a maintenance-network research model can compare tissue-specific HPGD/PGE2, NAD+/NADH, CD38, sirtuins, inflammatory state and local repair outcomes. Test rather than assume a common pathway. Separate pain, joint structure, muscle force, innervation, marrow cell output and intestinal repair. Include excess-PGE2 counterevidence, oncologic safety and human clinical trials. No personal medical data included.
+
+---
+
 ## WAR-RESEARCH-001 | Go Walkabout: falsifiable questions
 
 1. **Origin:** In human PDAC specimens, what proportion of IL-18 comes from malignant epithelial cells versus immune/stromal cells, and how does this vary by stage, subtype and KRAS treatment?
@@ -289,6 +307,7 @@ EVIDENCE: preclinical mechanism and early human research; connections across age
 For each new paper, record date, model/population, cell source, signalling arrow, measured outcome, intervention, adverse effects, evidence grade and a strongest alternative explanation. Maintain separate labels **Established in tested model / Supported association / Aletheia hypothesis / Contradictory evidence / Human clinical evidence**. Update the chain when a new paper contradicts it; don't preserve metaphors at the expense of biology.
 
 ## Change log
+- **2026-11-29, v0.5**: Bounded Go Walkabout adds WAR-REPAIR-003 (marrow/gut/denervation/GLP-1, redox cofactor and contrary PGE2 evidence).
 - **2026-11-29, v0.4**: Added WAR-REPAIR-001/002 and comparative map entry for 15-PGDH, cartilage/muscle evidence, GLP-1R metabolism and NITRO conditional repair. Existing cards preserved; human efficacy not established.
 - **2026-11-19, v0.3.0**: Go Walkabout into PS asymmetry: ATP11A/C, CDC50A/TMEM30A, XKR8 and TMEM16F; added opposing primary tumour outcomes (2022 colon PS-out increased growth vs 2025 pancreatic PS exposure with clearance), 2025–26 immune-suppression research, and revised research tests. No clinical treatment implied.
 - **2026-11-18, v0.2.0**: Added non-inhibition strategy, direct 2025 JCI mouse PDAC surface-PS evidence and its immune-suppression counterexamples; QPCTL-dependent CD47 maturation; CD47 long/short mRNA 3'-UTR-dependent localization; CD48 distinction and tumour specificity limits. Not a clinical treatment.
