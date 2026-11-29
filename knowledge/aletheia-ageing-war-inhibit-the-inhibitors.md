@@ -1,9 +1,9 @@
 # Aletheia Ageing War: Inhibit the Inhibitors
 
 Status: KNOWLEDGE-ONLY / RESEARCH PROJECT / NOT TREATMENT ADVICE  
-Version: 0.3.0  
+Version: 0.4  
 Created: 18 November 2026  
-Last evidence review: 19 November 2026  
+Last evidence review: 29 November 2026 (joint-repair addition; prior cards retain their original review dates)  
 Scope: cellular senescence, inflammatory signalling, macrophage reprogramming, NAD metabolism, immune evasion, pancreatic cancer, and the risks of indiscriminate inhibition.  
 Project principle: **Reveal harmful cells, restore useful clearance, redirect immune signals; inhibit only where necessary.**
 
@@ -118,6 +118,7 @@ Sources:
 | --- | --- | --- | --- | --- |
 | Senescent-cell SASP -> CD38 | Senescent cells affect inflammatory macrophages | CD38 NADase in immune cells | Tissue NAD+ consumption, metabolic ageing mechanism | Necessary inflammation resolution, pathogen defence, normal CD38 functions |
 | PDAC IL-18 -> STAT1 -> CD47 | Pancreatic tumour cells in the 2026 models | CD47 on tumour, SIRPα on macrophages | Less tumour-cell phagocytosis | CD47 protection of healthy cells; useful IL-18 immune stimulation |
+| 15-PGDH -> prostaglandin degradation | Aged/injured cartilage; aged muscle (mouse studies) | PGE2 and resident tissue cells | Reduced regenerative capacity; inhibition restores repair in tested models | Physiological prostaglandin regulation, tumour suppression, pain and inflammation control |
 | IL-18BP -> IL-18 restraint | Soluble IL-18 binding protein, multiple tissues | Free IL-18 availability to immune cells | Can constrain useful anti-tumour immunity or damaging inflammation | Tissue-appropriate inflammation control and immune safety |
 
 **Other original Ageing War targets to integrate later:** PARP, NAMPT, SARM1, NNMT, senescence clearance, LPS/inflammageing and NAD salvage. These should have their own independently sourced cards before they are used in comparisons. NAMPT, for example, contributes to NAD salvage and must not be automatically categorised as a harmful inhibitor. This update does not claim these separate branches have been reviewed here.
@@ -232,6 +233,47 @@ EVIDENCE: Primary mechanistic biology and opposing preclinical animal tumour mod
 
 ---
 
+## WAR-REPAIR-001 | 15-PGDH: release the brake on cartilage and muscle regeneration
+
+### Summary
+15-hydroxyprostaglandin dehydrogenase (15-PGDH, HPGD) metabolises PGE2 and other prostaglandins. Increased enzyme expression in aged and injured mouse articular cartilage is an experimentally supported constraint on repair. Inhibiting 15-PGDH with a small molecule increased matrix-producing articular chondrocyte states, reduced hypertrophic-like chondrocyte states, restored cartilage measures and reduced pain behaviours in mouse models. Human knee-replacement cartilage explants showed a regenerative response and reduced inflammation after treatment in culture. Existing chondrocyte gene-expression changes, rather than detectable stem/progenitor proliferation, appear to drive the effect. This is not clinical evidence of human joint regrowth.
+
+### Dates, independent checks and limits
+- Singla et al., Science: online 27 November 2025; issue 5 March 2026. DOI 10.1126/science.adx6649. The 29 November 2026 ScienceAlert story revisits this result, already covered on 9 January and 24 April 2026.
+- Palla et al., Science (2021), found that inhibiting 15-PGDH restored PGE2 signalling, muscle mass, force and exercise performance in aged mice. This is a separate tissue/model.
+- MF-300 (Epirium Bio): investigational oral 15-PGDH inhibitor; Phase 1 safety/PK data in volunteers and a planned sarcopenia Phase 2b are not evidence of clinical muscle or cartilage regeneration. No cartilage trial identified in the sources reviewed as of 29 November 2026. Stanford patents are licensed to Epirium; authors disclose equity/inventorship.
+- Context matters: PGE2 can mediate pain, synovitis and other inflammatory effects; HPGD can act as a tumour suppressor in some tissues. Receptor, dose, duration, local versus systemic exposure and disease context matter. A 2026 review flags potential discordance among structural repair, pain and subchondral/synovial responses. No indiscriminate systemic blockade or self-treatment.
+
+### Evidence
+- Primary cartilage paper: https://doi.org/10.1126/science.adx6649 ; open manuscript https://pmc.ncbi.nlm.nih.gov/articles/PMC13127300/
+- Primary muscle paper: https://pubmed.ncbi.nlm.nih.gov/33303683/
+- Independent critical context: https://doi.org/10.1038/s41413-026-00589-3
+- Prostaglandin metabolism and tumour biology: https://www.sciencedirect.com/science/article/pii/S1567576921008122
+- Recent musculoskeletal evidence review: https://www.mdpi.com/1420-3049/31/23/4302
+- Sponsor pipeline (commercial source): https://epirium.com/pipeline/
+- Secondary roundup: https://www.sciencealert.com/breakthrough-that-restores-aging-joints-may-help-treat-osteoarthritis
+
+EVIDENCE: supported in tested mouse models and short ex vivo human tissue experiments; human therapeutic efficacy, safety and durability unknown.
+
+## WAR-REPAIR-002 | Cartilage metabolism, GLP-1 signalling and conditional repair
+
+Two 2026 experimental semaglutide studies report cartilage-protective effects not explained solely by weight loss in mice. Qin et al. link GLP-1R–AMPK–PFKFB3 signalling to a shift from glycolysis toward oxidative phosphorylation in inflamed chondrocytes; a separate study implicates GLP-1R-mediated AKT/mTOR inhibition and autophagy. Early human evidence does not yet establish weight-independent structural regeneration or a class effect for tirzepatide.
+
+ARPA-H NITRO funds distinct approaches: Duke sustained-release drug combinations, Colorado Boulder intermittent drug delivery and defect repair, Columbia living biodegradable scaffolds, and WashU nanoparticle-delivered genetic circuits that respond to inflammation/mechanical loading and switch off as signals recede (October 2026 additional funding). Institutional reports describe animal results; human efficacy is unresolved. WashU is an example of conditional restoration rather than permanent inhibition.
+
+Sources: https://pubmed.ncbi.nlm.nih.gov/41666927/ ; https://pubmed.ncbi.nlm.nih.gov/42381999/ ; https://arpa-h.gov/explore-funding/programs/nitro ; https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks ; https://source.washu.edu/2026/10/osteoarthritis-therapy-study-advances-with-17-million-from-arpa-h/
+
+### Aletheia hypotheses / research questions
+1. Does cartilage-specific HPGD induction track senescence markers, SASP, macrophage CD38 or NAD+ status in the same human samples? No shared causal chain established.
+2. Compare local vs systemic 15-PGDH blockade, structural repair, pain, synovitis, bone remodelling and long-term oncologic safety.
+3. Does the GLP-1R pathway independently change HPGD/PGE2 or operate in parallel? Separate weight loss from cellular effects; test tirzepatide directly rather than assuming equivalence.
+4. Examine whether evidence extends to tendon, ligament, intervertebral disc or vertebral endplate tissue; knee articular cartilage results do not establish benefit for these tissues or spinal disease.
+5. Monitor trial registries for MF-300 sarcopenia and OA trials, and NITRO human studies; require independent replication and meaningful human outcomes.
+
+EVIDENCE: preclinical mechanism and early human research; connections across ageing pathways are hypotheses, not treatment advice.
+
+---
+
 ## WAR-RESEARCH-001 | Go Walkabout: falsifiable questions
 
 1. **Origin:** In human PDAC specimens, what proportion of IL-18 comes from malignant epithelial cells versus immune/stromal cells, and how does this vary by stage, subtype and KRAS treatment?
@@ -247,6 +289,7 @@ EVIDENCE: Primary mechanistic biology and opposing preclinical animal tumour mod
 For each new paper, record date, model/population, cell source, signalling arrow, measured outcome, intervention, adverse effects, evidence grade and a strongest alternative explanation. Maintain separate labels **Established in tested model / Supported association / Aletheia hypothesis / Contradictory evidence / Human clinical evidence**. Update the chain when a new paper contradicts it; don't preserve metaphors at the expense of biology.
 
 ## Change log
+- **2026-11-29, v0.4**: Added WAR-REPAIR-001/002 and comparative map entry for 15-PGDH, cartilage/muscle evidence, GLP-1R metabolism and NITRO conditional repair. Existing cards preserved; human efficacy not established.
 - **2026-11-19, v0.3.0**: Go Walkabout into PS asymmetry: ATP11A/C, CDC50A/TMEM30A, XKR8 and TMEM16F; added opposing primary tumour outcomes (2022 colon PS-out increased growth vs 2025 pancreatic PS exposure with clearance), 2025–26 immune-suppression research, and revised research tests. No clinical treatment implied.
 - **2026-11-18, v0.2.0**: Added non-inhibition strategy, direct 2025 JCI mouse PDAC surface-PS evidence and its immune-suppression counterexamples; QPCTL-dependent CD47 maturation; CD47 long/short mRNA 3'-UTR-dependent localization; CD48 distinction and tumour specificity limits. Not a clinical treatment.
 - **2026-11-18, v0.1.0**: Project knowledge branch created. Added the Sun et al. (2026) IL-18 -> STAT1 -> CD47/SIRPα pancreatic cancer mechanism, compared with senescence/SASP -> CD38/NAD+ ageing mechanism, documented IL-18's conflicting roles and CD47 safety constraints, and defined next research tests. No therapy or public app is claimed.
