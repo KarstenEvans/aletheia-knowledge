@@ -1,3 +1,10 @@
+## AK-AGEING-JOINT-0.4 | 29 November 2026 | RESEARCH UPDATED / ARTICLE REVIEW PENDING
+
+- [x] Added WAR-REPAIR-001/002 and 15-PGDH comparative entry to [Ageing War knowledge](knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md), v0.4; verified read-back. Primary mouse and human explant evidence distinguished from clinical outcomes.
+- [x] Drafted section 11 and references 19–28 in the original article manuscript on [review branch](https://github.com/KarstenEvans/aletheia/blob/review/aging-battlefield-joint-repair/aletheia-go/01-the-aging-battlefield.md). Published main article/PDF unchanged.
+- [ ] Owner review of joint-repair section, then regenerate and visually check matching HTML/PDF with existing links and artwork. Do not overwrite or publish the original edition without approval. Original PDF blob exists but rendering not verified in this session.
+- [ ] Follow MF-300 sarcopenia/OA clinical evidence, NITRO human trials, PGE2 safety and direct GLP-1R effects; distinguish new trial results from republished 2025 news.
+
 ## AK-RESEARCH-SOURCES-0.1 | 28 November 2026
 
 - [x] Canonical [Aletheia Research Sources](knowledge/aletheia-research-sources.md) committed and read back; five core and five supporting sources.
