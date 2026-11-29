@@ -1,9 +1,12 @@
-## AK-AGEING-JOINT-0.4 | 29 November 2026 | RESEARCH UPDATED / ARTICLE REVIEW PENDING
+## AK-AGEING-JOINT-0.5 | 29 November 2026 | CONSOLIDATED RESEARCH / GITHUB SOURCE UPDATED
 
 - [x] Added WAR-REPAIR-001/002 and 15-PGDH comparative entry to [Ageing War knowledge](knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md), v0.4; verified read-back. Primary mouse and human explant evidence distinguished from clinical outcomes.
-- [x] Drafted section 11 and references 19–28 in the original article manuscript on [review branch](https://github.com/KarstenEvans/aletheia/blob/review/aging-battlefield-joint-repair/aletheia-go/01-the-aging-battlefield.md). Published main article/PDF unchanged.
-- [ ] Owner review of joint-repair section, then regenerate and visually check matching HTML/PDF with existing links and artwork. Do not overwrite or publish the original edition without approval. Original PDF blob exists but rendering not verified in this session.
+- [x] Drafted section 11 and references 19–28 in the original article manuscript on [review branch](https://github.com/KarstenEvans/aletheia/blob/review/aging-battlefield-joint-repair/aletheia-go/01-the-aging-battlefield.md). Superseded by consolidated publication below.
+- [x] Owner authorised the complete illustrated edition; consolidated the recovered 17 November and 19 November manuscripts, added joint repair and bounded Go Walkabout findings, and published exact PDF, Markdown, HTM/HTML, resources HTM and artwork to main. [Commit](https://github.com/KarstenEvans/aletheia/commit/da4c235383999180da49765a4b6c59dc6d28eea3). Original seven-page PDF retained byte-for-byte as `01-the-aging-battlefield.pdf.bak`.
 - [ ] Follow MF-300 sarcopenia/OA clinical evidence, NITRO human trials, PGE2 safety and direct GLP-1R effects; distinguish new trial results from republished 2025 news.
+
+- [x] Knowledge version 0.5 includes WAR-REPAIR-003; new PDF 12 pages, 51 references; local PDF rendered and inspected; Git blob SHA verified for all seven published paths.
+- [ ] Verify live Pages deployment, article navigation and book availability before any promotional Christmas post.
 
 ## AK-RESEARCH-SOURCES-0.1 | 28 November 2026
 
