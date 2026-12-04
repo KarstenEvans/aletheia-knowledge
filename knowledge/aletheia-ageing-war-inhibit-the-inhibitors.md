@@ -1,10 +1,10 @@
 # Aletheia Ageing War: Inhibit the Inhibitors
 
 Status: KNOWLEDGE-ONLY / RESEARCH PROJECT / NOT TREATMENT ADVICE  
-Version: 0.5  
+Version: 0.6  
 Created: 18 November 2026  
-Last evidence review: 29 November 2026 (joint-repair addition; prior cards retain their original review dates)  
-Scope: cellular senescence, inflammatory signalling, macrophage reprogramming, NAD metabolism, immune evasion, pancreatic cancer, and the risks of indiscriminate inhibition.  
+Last evidence review: 4 December 2026 (neuroimmune and lactate additions; prior cards retain their original review dates)  
+Scope: cellular senescence, inflammatory signalling, macrophage reprogramming, NAD metabolism, immune evasion, pancreatic cancer, neuroimmune regulation, microbial lactate stereochemistry, and the risks of indiscriminate inhibition.  
 Project principle: **Reveal harmful cells, restore useful clearance, redirect immune signals; inhibit only where necessary.**
 
 > This public file records research hypotheses and independently attributable findings. It is neither a cancer-treatment protocol nor an instruction to use medicines, supplements or unapproved interventions. It contains no personal health information.
@@ -292,6 +292,52 @@ EVIDENCE: preclinical mechanism and early human research; connections across age
 
 ---
 
+## WAR-NEURO-001 | Gut–muscle–vagus–immune maintenance axis
+
+**Evidence review: 4 December 2026.** Research hypothesis, not a clinical recommendation.
+
+### Summary
+Exercise can alter outgoing vagal neuron activity in mice; microbial metabolites can independently activate incoming vagal sensory pathways. Neural regulation can influence inflammation in humans in a particular clinical setting. These are distinct observations, not proof of one continuous causal pathway or reversal of ageing.
+
+### Evidence and limits
+- **E1 — animal research, secondary report:** Aziz et al., *Exercise-Induced Vagal Neuroplasticity and Autonomic Adaptation Mediated by Metabolic Signaling*, Circulation Research (2026), https://doi.org/10.1161/CIRCRESAHA.126.328505 . UCL's 3 December report describes six weeks of mouse exercise training, approximately twice the resting firing rate in studied brainstem vagal neurons and direct effects of lactate on neural activity. https://www.ucl.ac.uk/news/2026/dec/exercise-supports-health-training-vagus-nerve . Primary full text inaccessible; reagent stereochemistry, experimental conditions and measured cognitive outcomes not verified. Muscle-derived exercise lactate is predominantly L-lactate; this does not establish the reagent used.
+- **E2 — animal/cellular:** *Select microbial metabolites in the small intestinal lumen regulate vagal activity via receptor-mediated signaling*, iScience (2025), https://pubmed.ncbi.nlm.nih.gov/39877906/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11772968/ . Microbiota restoration and metabolite experiments implicate short-chain fatty acids, bile acids and 3-indoxyl sulfate in vagal afferent signalling. Sensory activation alone is not proof of beneficial immune effects; 3-indoxyl sulfate can be harmful in other contexts.
+- **E3 — human association and mouse intervention:** Scheiman et al., Nature Medicine (2019), https://doi.org/10.1038/s41591-019-0485-4 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7368972/ . Exercise-derived lactate can enter the mouse intestinal lumen; Veillonella metabolism to propionate and experimental running outcomes support microbial cross-feeding, not a demonstrated human treatment.
+- **E4 — animal mechanism and counterexample:** Dohnalová et al., Nature (2022), https://doi.org/10.1038/s41586-022-05525-z ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11162758/ . Microbial fatty acid amides influence exercise motivation through spinal afferents and dopamine; vagal afferent ablation did not alter running capacity in this model. Do not relabel this pathway as vagal.
+- **E5 — human randomised sham-controlled trial:** RESET-RA, Nature Medicine (online 2025; issue 2026), https://doi.org/10.1038/s41591-025-04114-7 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12823386/ . Among 242 participants with inadequately controlled rheumatoid arthritis, implanted vagus-targeted stimulation achieved ACR20 in 35.2% versus 24.2% with sham at three months (p=0.0209). This is disease- and device-specific clinical evidence, not proof that exercise, microbial interventions or external stimulation reproduce the effect.
+- **E6 — macrophage/NAD anchor:** LPS induced CD38 in human cultured macrophages (https://pubmed.ncbi.nlm.nih.gov/30042766/); experimental LPS exposure increased macrophage CD38 and reduced tissue NAD in mice (https://doi.org/10.1038/s42255-020-00305-3). Chini et al. also observed LPS-related intracellular NAD loss in CD38-deficient macrophages, indicating parallel mechanisms (https://doi.org/10.1038/s42255-020-00298-z). Cross-reference WAR-IMM-001.
+
+### Aletheia hypothesis — provisional
+Transient exercise-associated L-lactate signals and selected microbial metabolites may support complementary neural regulatory pathways. If these pathways reduce persistent inflammatory stimulation in relevant tissues, they might reduce excessive macrophage CD38 activity and preserve NAD availability and repair capacity. A reciprocal maintenance loop involving mobility, microbial metabolism, neural regulation and tissue function is plausible but not established. Afferent and efferent vagal activity, spinal signalling and systemic effects must be measured separately. Neither general HRV nor reduced circulating cytokines alone demonstrates a specific vagal-CD38 mechanism.
+
+### Discriminating tests
+Compare age groups, matched exercise workloads and resting states; distinguish acute pulses from chronic exposure. Measure D/L-lactate separately in gut, portal and peripheral compartments, microbial conversion, vagal afferent/efferent activity, cytokines, macrophage subset-specific CD38 expression and NADase activity, NAD+/NADH, actual efferocytosis and barrier/repair outcomes. Compare neural dependence with direct metabolite effects, workload, weight change and other exercise signals. A result showing neural changes without CD38/NAD changes would weaken the proposed mediation. Preserve pathogen defence and normal inflammatory resolution. Human evidence for integrated mechanism and ageing outcomes is absent in this review.
+
+---
+
+## WAR-MET-LACTATE-001 | Lactate stereochemistry and microbial cross-feeding
+
+**Evidence review: 4 December 2026.** Research hypothesis; cross-reference WAR-NEURO-001 and WAR-IMM-001.
+
+### Summary
+D- and L-lactate have different origins, enzymes and turnover. Exercise produces predominantly L-lactate; microbes can produce and consume either isomer. Human methylglyoxal detoxification also produces D-lactate. D-lactate may contribute to metabolic dysfunction in obesity models, while L-lactate serves as a physiological fuel and signal. Neither isomer is uniformly harmful or protective.
+
+### Evidence and counterevidence
+- **E7 — mouse metabolic disease:** Fang et al., Cell Metabolism (2025), https://doi.org/10.1016/j.cmet.2025.07.001 ; https://pubmed.ncbi.nlm.nih.gov/40738110/ . Microbiota-derived D-lactate contributed to host glucose/lipid metabolism; intestinal trapping improved hyperglycaemia and fatty liver outcomes in obese mice. Human clinical efficacy and human ageing causality are not established. Primary abstract/indexed publisher material reviewed; full methods not verified.
+- **E8 — bovine cell comparison:** D-lactate, unlike L-lactate under the tested conditions, increased IL-6/IL-8 in bovine synovial fibroblasts via MCT1-dependent signalling (2020), https://pubmed.ncbi.nlm.nih.gov/33202791/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7698040/ . Follow-up work implicates HIF-1 (2021), https://pmc.ncbi.nlm.nih.gov/articles/PMC8007789/ . Do not extrapolate directly to human arthritis or macrophage CD38.
+- **E9 — counterexample, host inflammatory lactate:** Haas et al., PLOS Biology (2015), https://doi.org/10.1371/journal.pbio.1002202 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4504715/ ; Pucino et al. (2019), https://pubmed.ncbi.nlm.nih.gov/31708446/ . Lactate in inflamed tissue changes T-cell migration and effector function, including pro-inflammatory CD4 responses. Host-derived lactate is predominantly L-lactate; not all harmful lactate biology can be attributed to D-lactate. Reagent enantiomer, pH and salt/acid form should be verified per experiment before stereospecific attribution.
+- **E10 — counterexample, beneficial D-lactate:** *Programing of an Intravascular Immune Firewall by the Gut Microbiota Protects against Pathogen Dissemination during Infection* (2020), https://pubmed.ncbi.nlm.nih.gov/32810440/ . Microbial D-lactate enabled Kupffer-cell pathogen capture and clearance in mice. A separate mouse study showed D-lactate-dependent neutrophil recruitment during infection (2023), https://pubmed.ncbi.nlm.nih.gov/37195866/ . Indiscriminate removal may compromise normal defence.
+- **E11 — microbial ecology:** *D- and L-lactate consumers are taxonomically, biochemically, and energetically different*, ISME Communications (2026), https://doi.org/10.1093/ismeco/ycag180 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13411273/ . Isomer-specific chemostat enrichment selected distinct microbial communities and biochemical strategies. This is ecological/mechanistic evidence, not proof of efficacy in the human gut. Strain identity, substrate competition and community context matter.
+- Cross-feeding leads: Veillonella (lactate-to-propionate; E3), Bifidobacterium (lactate/acetate production), and Anaerobutyricum hallii (lactate/acetate-to-butyrate). The latter two are research leads requiring strain-specific evidence; no probiotic recommendation. Lactate racemase and isomer-specific dehydrogenases warrant investigation.
+
+### Aletheia hypothesis — provisional
+Excess D-lactate exposure relative to microbial consumption and host clearance may contribute to metabolic or inflammatory dysfunction in susceptible hosts. Physiological pulses of L-lactate may support exercise-associated neural and metabolic adaptation. The distinction is not a universal good/bad classification. Persistent L-lactate in inflamed tissue and acute D-lactate-dependent host defence are important falsification constraints. A causal D-lactate → CD38 → NAD depletion pathway and a D/L differential effect on vagal adaptation remain untested.
+
+### Discriminating tests
+Record isomer, source, concentration, compartment, exposure duration, clearance and pH. Quantify absolute production/consumption flux, not stool abundance alone; identify microbial lactate dehydrogenases and racemase, substrate and conversion products. Compare matched D/L exposures with pH and osmolarity controls, matched LPS burden, methylglyoxal/glyoxalase activity, liver/kidney function and host clearance. Measure glucose handling, liver lipid/inflammation, macrophage CD38/NADase, NAD+/NADH and pathogen defence separately. A null D/L difference after matched exposure or a benefit independent of CD38 would revise the hypothesis. Do not infer benefit from eliminating an entire bacterial genus or from increasing total lactate.
+
+---
+
 ## WAR-RESEARCH-001 | Go Walkabout: falsifiable questions
 
 1. **Origin:** In human PDAC specimens, what proportion of IL-18 comes from malignant epithelial cells versus immune/stromal cells, and how does this vary by stage, subtype and KRAS treatment?
@@ -307,6 +353,7 @@ EVIDENCE: preclinical mechanism and early human research; connections across age
 For each new paper, record date, model/population, cell source, signalling arrow, measured outcome, intervention, adverse effects, evidence grade and a strongest alternative explanation. Maintain separate labels **Established in tested model / Supported association / Aletheia hypothesis / Contradictory evidence / Human clinical evidence**. Update the chain when a new paper contradicts it; don't preserve metaphors at the expense of biology.
 
 ## Change log
+- **2026-12-04, v0.6**: Added WAR-NEURO-001 and WAR-MET-LACTATE-001, including stereochemistry, distinct afferent/efferent and spinal routes, opposing lactate effects and falsifiable CD38/NAD research questions. Authorised knowledge update; hypotheses remain provisional. No published article or clinical recommendation changed.
 - **2026-11-29, v0.5**: Bounded Go Walkabout adds WAR-REPAIR-003 (marrow/gut/denervation/GLP-1, redox cofactor and contrary PGE2 evidence).
 - **2026-11-29, v0.4**: Added WAR-REPAIR-001/002 and comparative map entry for 15-PGDH, cartilage/muscle evidence, GLP-1R metabolism and NITRO conditional repair. Existing cards preserved; human efficacy not established.
 - **2026-11-19, v0.3.0**: Go Walkabout into PS asymmetry: ATP11A/C, CDC50A/TMEM30A, XKR8 and TMEM16F; added opposing primary tumour outcomes (2022 colon PS-out increased growth vs 2025 pancreatic PS exposure with clearance), 2025–26 immune-suppression research, and revised research tests. No clinical treatment implied.
