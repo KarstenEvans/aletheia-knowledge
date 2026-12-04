@@ -1,3 +1,10 @@
+## AK-AGEING-NEURO-0.6 | 4 December 2026 | KNOWLEDGE UPDATED
+
+- [x] Owner authorised canonical knowledge update; added WAR-NEURO-001 and WAR-MET-LACTATE-001 to [Ageing War knowledge](knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md), version 0.6. [Commit receipt](https://github.com/KarstenEvans/aletheia-knowledge/commit/ad29f8d8ba798a714c20a6e7ded51a6c34cc0b47). Exact read-back matched; prior cards preserved. No published Aging Battlefield article changed.
+- [ ] Steward review of new hypotheses and evidence notes; obtain full Aziz et al. and Fang et al. methods and verify lactate reagent stereochemistry.
+- [ ] Investigate D/L lactate flux, microbial consumers, vagal directionality, macrophage CD38/NAD and opposing pathogen-defence effects; no clinical claim.
+- [ ] Consider a new Aging Battlefield article edition only after explicit authorisation.
+
 ## AK-AGEING-JOINT-0.5 | 29 November 2026 | CONSOLIDATED RESEARCH / GITHUB SOURCE UPDATED
 
 - [x] Added WAR-REPAIR-001/002 and 15-PGDH comparative entry to [Ageing War knowledge](knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md), v0.4; verified read-back. Primary mouse and human explant evidence distinguished from clinical outcomes.
