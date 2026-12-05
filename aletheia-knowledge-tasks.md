@@ -1,3 +1,12 @@
+## AK-AGEING-MICROBE-0.7 | 5 December 2026 | KNOWLEDGE UPDATED
+
+- [x] Owner authorised WAR-MICROBE-001; added to [Ageing War knowledge](knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md), version 0.7. [Commit receipt](https://github.com/KarstenEvans/aletheia-knowledge/commit/a5772f1fbc482a92c7a8ce1b8819a805214f425e). Exact read-back matched; all prior cards preserved.
+- [x] Preserve source-linked alternative legumes, experimental fermented milk and supplemented seaweed medium (γ-PGA measured, not nattokinase); distinguish strain-specific gut germination, microbiome associations and fengycin effects.
+- [ ] Steward review: seaweed-yoghurt/synbiotic concept; compare strain-specific outputs, acid incompatibility, food safety, iodine, ammonia and biogenic amines. No home fermentation procedure or validated recipe.
+- [ ] Investigate active nattokinase production in the gut versus food carryover, absorption and systemic PAI-1 engagement; distinguish transient germination from durable colonisation; preserve normal haemostasis.
+- [ ] Follow up cross-feeding, D/L-lactate, SCFAs, LPS/CD38/NAD and digestive tolerability with strain-resolved evidence and infection/bleeding counterevidence.
+- [ ] Separate future review of proposed PAI-1/fibrin and amyloid research cards; not yet canonical additions. No published Aging Battlefield article changed.
+
 ## AK-AGEING-NEURO-0.6 | 4 December 2026 | KNOWLEDGE UPDATED
 
 - [x] Owner authorised canonical knowledge update; added WAR-NEURO-001 and WAR-MET-LACTATE-001 to [Ageing War knowledge](knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md), version 0.6. [Commit receipt](https://github.com/KarstenEvans/aletheia-knowledge/commit/ad29f8d8ba798a714c20a6e7ded51a6c34cc0b47). Exact read-back matched; prior cards preserved. No published Aging Battlefield article changed.
