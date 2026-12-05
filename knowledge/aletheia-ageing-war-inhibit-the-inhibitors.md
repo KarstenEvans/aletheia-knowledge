@@ -1,10 +1,10 @@
 # Aletheia Ageing War: Inhibit the Inhibitors
 
 Status: KNOWLEDGE-ONLY / RESEARCH PROJECT / NOT TREATMENT ADVICE  
-Version: 0.6  
+Version: 0.7  
 Created: 18 November 2026  
-Last evidence review: 4 December 2026 (neuroimmune and lactate additions; prior cards retain their original review dates)  
-Scope: cellular senescence, inflammatory signalling, macrophage reprogramming, NAD metabolism, immune evasion, pancreatic cancer, neuroimmune regulation, microbial lactate stereochemistry, and the risks of indiscriminate inhibition.  
+Last evidence review: 5 December 2026 (microbial proteases and seaweed synbiotic concept; prior cards retain their original review dates)  
+Scope: cellular senescence, inflammatory signalling, macrophage reprogramming, NAD metabolism, immune evasion, pancreatic cancer, neuroimmune regulation, microbial lactate stereochemistry, microbial proteases and fermented-food research, and the risks of indiscriminate inhibition.  
 Project principle: **Reveal harmful cells, restore useful clearance, redirect immune signals; inhibit only where necessary.**
 
 > This public file records research hypotheses and independently attributable findings. It is neither a cancer-treatment protocol nor an instruction to use medicines, supplements or unapproved interventions. It contains no personal health information.
@@ -338,6 +338,39 @@ Record isomer, source, concentration, compartment, exposure duration, clearance 
 
 ---
 
+## WAR-MICROBE-001 | Bacillus subtilis natto, microbial proteases and seaweed synbiotic foods
+
+**Evidence review: 5 December 2026.** Owner-authorised addition to the research war chest. Research-only; no validated recipe, supplement recommendation or clinical treatment.
+
+### Summary
+Natto is a fermented food; nattokinase (subtilisin NAT) is an extracellular serine protease made by selected Bacillus subtilis strains. Food fermentation, delivery of viable spores, gut germination, in-situ enzyme production and systemic enzyme action are separate propositions. The bacterium need not consume soybean specifically; substrate and strain influence which products it makes. Other potential products include menaquinone-7 (MK-7), polyglutamic acid (γ-PGA), digestive enzymes and strain-dependent antimicrobial metabolites.
+
+### Evidence and counterevidence
+- **E1 — food fermentation:** Rocchi et al., Heliyon (2024), https://doi.org/10.1016/j.heliyon.2024.e26849 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10923668/ (full-text sections checked). Three strains and six legumes: fibrin-plate activity was detected with soy, red lentils, chickpeas, green peas and lupins, but not brown beans in the tested conditions. Soy gave the highest average fibrinolytic activity; the MK-7-high strain 92 had the lowest nattokinase activity. Chickpeas with strain 92 yielded 2002 µg MK-7/100 g; red lentils released substantial free amino acids but also had relatively high ammonia. These are laboratory food measurements, not clinical effects or universal nutrient values.
+- **E2 — seaweed bioprocess:** Frontiers in Chemistry (2023), https://doi.org/10.3389/fchem.2023.1158147 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10158937/ (publisher/indexed full-text extracts checked). B. subtilis natto ATCC15245 produced γ-PGA in supplemented media based on Laminaria digitata (9.1 g/L), Saccharina latissima (10.2 g/L) and Alaria esculenta (13 g/L), versus standard medium (14.4 g/L). This was an industrial process, not food validation; nattokinase was not measured and unsupplemented seaweed cannot be assumed sufficient.
+- **E3 — dairy:** Journal of Dairy Science (2021), https://pubmed.ncbi.nlm.nih.gov/34218912/ ; https://www.sciencedirect.com/science/article/pii/S0022030221007013 (indexed abstract/full-text extracts). Natto-derived strain JNFE0126 produced nattokinase and milk-clotting enzyme in experimental fermented milk. The authors specifically cautioned against pairing this strain with acid-producing bacteria such as Lactobacillus for milk fermentation. A yoghurt-like product is feasible in a research setting, but conventional acidic yoghurt is not equivalent to natto fermentation. No human thrombolytic efficacy was established.
+- **E4 — human gut survival:** Colom et al., Frontiers in Microbiology (2021), https://doi.org/10.3389/fmicb.2021.715863 ; https://pubmed.ncbi.nlm.nih.gov/34408741/ (indexed abstract/full-text extracts). Randomised crossover study in 11 ileostomy participants detected DE111 spores and vegetative cells in ileal effluent beginning about three hours after ingestion. This supports survival/germination for DE111, not permanent colonisation or nattokinase secretion by natto strains in vivo.
+- **E5 — human microbiome:** SONOMONO natto powder study (2022), https://pmc.ncbi.nlm.nih.gov/articles/PMC9505718/ (indexed full-text extracts; direct page blocked on recheck). Reported relative-abundance increases in Bifidobacterium and Blautia in relevant analyses. Direct metabolic cross-feeding, absolute abundance changes, causal host benefit and stable colonisation remain unresolved. Cross-reference WAR-MET-LACTATE-001.
+- **E6 — human pathogen-specific communication:** Piewngam et al., Lancet Microbe (2023), https://pubmed.ncbi.nlm.nih.gov/36646104/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9932624/ (indexed abstract/full-text extracts). Phase 2 double-blind placebo-controlled trial in Thailand, 115 participants: MB40 reduced stool S. aureus counts by 96.8% and nasal counts by 65.4% after 30 days. Fengycin-mediated interference with staphylococcal quorum sensing is a supported mechanistic lead. MB40 was selected for greater fengycin production than comparator strains including Natto; this is not a general natto effect, a proven treatment for invasive infection, or proof of lower gut LPS.
+- **E7 — digestive tolerability:** BS50 randomised placebo-controlled trial (2022), https://pubmed.ncbi.nlm.nih.gov/36269141/ (abstract record accessed): selected healthy adults reported improvement in a composite of gas-related symptoms. Benefit is strain- and population-specific; gas, discomfort and altered bowel movements remain possible. Beans and seaweed fibres may themselves contribute to intolerance.
+- **E8 — PAI-1 bridge:** Urano et al., JBC (2001), https://doi.org/10.1074/jbc.M101751200 ; https://pubmed.ncbi.nlm.nih.gov/11325965/ (indexed abstract). Purified subtilisin NAT cleaved and inactivated active PAI-1 in biochemical experiments. An oral human pilot (2013), https://pubmed.ncbi.nlm.nih.gov/23709455/ (indexed abstract), measured immunoreactive nattokinase-related material in serum; this does not prove intact catalytically active enzyme reaches systemic PAI-1. No evidence here establishes a gut Bacillus → active circulating nattokinase → PAI-1 inhibition → improved ageing chain.
+- **E9 — safety counterevidence:** Genotypically matched natto-associated bacteremia after gastrointestinal perforation, https://pubmed.ncbi.nlm.nih.gov/37735785/ ; additional case reports including https://pubmed.ncbi.nlm.nih.gov/38298221/ (indexed abstracts). Live Bacillus is not intrinsically harmless; vulnerable hosts warrant medical advice. Nattokinase may increase bleeding risk; natto's MK-7 can interfere with warfarin management. See https://www.mskcc.org/cancer-care/integrative-medicine/herbs/nattokinase (safety reference retained for follow-up). Seaweed iodine and contaminant levels, allergens, biogenic amines, ammonia, microbial contamination and food safety require evaluation.
+
+### Aletheia hypothesis — provisional: microbial maintenance / seaweed yoghurt
+Can a strain-defined food or synbiotic support useful microbial enzymes and ecological interactions without disturbing normal host protection? Compare food-grade seaweed, red lentils, chickpeas, soy and milk as candidate substrates; consider Bifidobacterium and lactic acid bacteria as separate ecological partners, not necessarily simultaneous starters. The seaweed-yoghurt idea is a concept for professional food-science validation, not a home fermentation procedure. Separately fermented components and conventional yoghurt are comparators, not assumed solutions. No assumption that every strain produces nattokinase, MK-7 or fengycins or that these activities co-occur in the gut.
+
+### Discriminating tests and war-chest leads
+1. Identify strains and distinguish spores, viable vegetative cells, fermentation products and purified enzymes. Compare verified substrate-dependent protease activity, MK-7, γ-PGA, amino acids, ammonia, D/L-lactate, pH and viable counts; measure actual nattokinase identity/activity rather than infer it from generic fibrinolysis.
+2. Compare single-culture versus professionally validated mixed/separate fermentations; assess safety, stability, iodine/contaminants, allergenicity, unwanted microorganisms and sensory tolerability before any human study.
+3. Distinguish transient passage from engraftment using strain-resolved measurements; examine intestinal compartment, substrate availability, oxygen/pH and microbial competition. Test whether detectable enzyme is expressed and active in the gut rather than carried in from food.
+4. Quantify active enzyme versus immunoreactive fragments, intestinal versus systemic exposure, PAI-1 activity, tPA/plasmin and fibrin turnover. Do not equate lower PAI-1 with universal benefit: preserve haemostasis and normal repair.
+5. Measure microbial cross-feeding, absolute Bifidobacterium/Blautia abundance, D/L-lactate flux, SCFAs, barrier function, LPS exposure, macrophage CD38/NAD and relevant symptoms independently. A change in stool composition alone does not establish a maintenance mechanism.
+6. Retain negative results: lack of in-situ enzyme activity, acid incompatibility, absence of durable colonisation, unwanted metabolites, bleeding or infection risk would weaken or constrain the hypothesis.
+
+**Evidence discipline:** targeted PubMed/PMC and publisher-indexed verification on 5 December 2026; not a systematic review. Direct full-text access was incomplete for some papers. Europe PMC, bioRxiv, medRxiv and arXiv were not separately searched in this preservation pass. The broader proposed PAI-1/fibrin and amyloid cards remain separate research leads, not approved here as new canonical cards. No personal medical information.
+
+---
+
 ## WAR-RESEARCH-001 | Go Walkabout: falsifiable questions
 
 1. **Origin:** In human PDAC specimens, what proportion of IL-18 comes from malignant epithelial cells versus immune/stromal cells, and how does this vary by stage, subtype and KRAS treatment?
@@ -353,6 +386,7 @@ Record isomer, source, concentration, compartment, exposure duration, clearance 
 For each new paper, record date, model/population, cell source, signalling arrow, measured outcome, intervention, adverse effects, evidence grade and a strongest alternative explanation. Maintain separate labels **Established in tested model / Supported association / Aletheia hypothesis / Contradictory evidence / Human clinical evidence**. Update the chain when a new paper contradicts it; don't preserve metaphors at the expense of biology.
 
 ## Change log
+- **2026-12-05, v0.7**: Added WAR-MICROBE-001: strain-specific Bacillus fermentation, alternative legume and seaweed substrates, gut germination, microbial signalling, PAI-1 bridge, safety counterevidence and provisional seaweed-yoghurt research concept. Owner authorised knowledge preservation; no clinical claim or published article changed.
 - **2026-12-04, v0.6**: Added WAR-NEURO-001 and WAR-MET-LACTATE-001, including stereochemistry, distinct afferent/efferent and spinal routes, opposing lactate effects and falsifiable CD38/NAD research questions. Authorised knowledge update; hypotheses remain provisional. No published article or clinical recommendation changed.
 - **2026-11-29, v0.5**: Bounded Go Walkabout adds WAR-REPAIR-003 (marrow/gut/denervation/GLP-1, redox cofactor and contrary PGE2 evidence).
 - **2026-11-29, v0.4**: Added WAR-REPAIR-001/002 and comparative map entry for 15-PGDH, cartilage/muscle evidence, GLP-1R metabolism and NITRO conditional repair. Existing cards preserved; human efficacy not established.
