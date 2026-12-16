@@ -1,3 +1,11 @@
+## AK-AGEING-0.8 | 16 December 2026 | KNOWLEDGE AND ARTICLE SOURCE PUBLISHED
+
+- [x] Owner authorised broadening and publication. Canonical [Ageing War v0.8](knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md) now uses Inhibit, Restore, Resolve and preserves earlier cards; three new cards on dark proteome, SELENOW and epithelial protection. [Knowledge commit](https://github.com/KarstenEvans/aletheia-knowledge/commit/60e355a3e59a6fc9c9acd8aa007ea5f07002cad1).
+- [x] Published revised Aging Battlefield Markdown, HTML/HTM, references resource page and Aletheia Go listing to main. [Article source commit](https://github.com/KarstenEvans/aletheia/commit/b0d9bce00d7c2f437574c2c9c7847f5e89980837). The 29 November PDF is preserved and explicitly labelled; browser print is the current-edition PDF fallback.
+- [ ] Independently check deployed web edition, regenerate and visually validate an illustrated December PDF if required.
+- [ ] GitHub Discussions: direct access/write capability unavailable in this session; prepare a combined update and post only when a suitable thread and write access are verified.
+- [ ] Follow-up experiments: distinguish disease-specific effects, human vs model evidence, selenium adequacy vs excess, and SELENOW/GPX4/SELENOI mechanisms; no established IBS supplementation benefit or ageing therapy.
+
 ## AK-AGEING-MICROBE-0.7 | 5 December 2026 | KNOWLEDGE UPDATED
 
 - [x] Owner authorised WAR-MICROBE-001; added to [Ageing War knowledge](knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md), version 0.7. [Commit receipt](https://github.com/KarstenEvans/aletheia-knowledge/commit/a5772f1fbc482a92c7a8ce1b8819a805214f425e). Exact read-back matched; all prior cards preserved.
