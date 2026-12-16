@@ -1,11 +1,11 @@
 # Aletheia Ageing War: Inhibit the Inhibitors
 
 Status: KNOWLEDGE-ONLY / RESEARCH PROJECT / NOT TREATMENT ADVICE  
-Version: 0.7  
+Version: 0.8  
 Created: 18 November 2026  
-Last evidence review: 5 December 2026 (microbial proteases and seaweed synbiotic concept; prior cards retain their original review dates)  
-Scope: cellular senescence, inflammatory signalling, macrophage reprogramming, NAD metabolism, immune evasion, pancreatic cancer, neuroimmune regulation, microbial lactate stereochemistry, microbial proteases and fermented-food research, and the risks of indiscriminate inhibition.  
-Project principle: **Reveal harmful cells, restore useful clearance, redirect immune signals; inhibit only where necessary.**
+Last evidence review: 16 December 2026 (dark proteome, RNA fusions, selenium-dependent inflammation resolution and barrier protection; prior cards retain their original review dates)  
+Scope: cellular senescence, inflammatory signalling, macrophage reprogramming, NAD metabolism, immune evasion, pancreatic cancer, neuroimmune regulation, microbial lactate stereochemistry, microbial proteases and fermented-food research, dark proteome, RNA fusion, selenium-dependent maintenance, active inflammation resolution, and the risks of indiscriminate inhibition.  
+Project principle: **Inhibit harmful interference; Restore missing maintenance; Resolve inflammation. Reveal and redirect selectively; preserve normal protective functions.**
 
 > This public file records research hypotheses and independently attributable findings. It is neither a cancer-treatment protocol nor an instruction to use medicines, supplements or unapproved interventions. It contains no personal health information.
 
@@ -28,6 +28,16 @@ Many biological signals have two or more roles. A protective signal may be hijac
 **New strategic principle: immune recognition and immune metabolism are related but different fronts.** Macrophages can contribute to chronic tissue NAD+ loss through CD38 *and* may fail to engulf tumour cells when tumour CD47 engages macrophage SIRPα. Do not infer that the same macrophage population, intervention or signalling pathway underlies both without evidence.
 
 ---
+
+### Broadened framework — Inhibit, Restore, Resolve (v0.8, 16 December 2026)
+
+| Strategy | Research objective | Essential safeguard |
+| --- | --- | --- |
+| Inhibit | Remove excessive or hijacked interference, e.g. a pathological checkpoint or excess enzyme activity | Retain normal protective functions and select the affected cell, tissue and time |
+| Restore | Recover missing maintenance capacity, energy regulation, barrier integrity or useful clearance | Correct deficits rather than assume more activity or nutrient intake is better |
+| Resolve | Actively complete inflammation and repair, including efferocytosis and appropriate lipid signals | Preserve antimicrobial defence and distinguish resolution from immunosuppression |
+
+**Discover, reveal and redirect** are cross-cutting research methods, not additional compulsory intervention categories. First establish whether all relevant signals and translated products are known. Identify the defect, the protective trade-off, and a falsifiable outcome before choosing any direction. None of these strategies is a clinical protocol.
 
 ## WAR-IMM-001 | CD38: senescent cells can indirectly accelerate NAD+ consumption
 
@@ -371,6 +381,55 @@ Can a strain-defined food or synbiotic support useful microbial enzymes and ecol
 
 ---
 
+## WAR-PROTEOME-001 | Discover missing signals before selecting targets
+
+### Summary
+The dark proteome and regulated RNA fusions expand the set of candidate signals and regulators. They are not evidence of a single new cause of ageing.
+
+- **Peptideins and microproteins:** the TransCODE Consortium (Nature, 6 May 2026) investigated 7,264 noncanonical reading frames, finding peptide-level evidence for approximately a quarter; experimentally demonstrated translation does not itself establish a conventional functional protein-coding gene. https://doi.org/10.1038/s41586-026-10459-x
+- **Inflammatory RNA fusion:** Venezia et al. (Nature, 2 September 2026) found mouse macrophage GSDMD-TMEM106A enhanced canonical gasdermin-D pore formation and IL-1β release. Loss reduced lethal sepsis susceptibility but impaired antibacterial defence; overexpression reversed that trade-off. This is a hybrid protein from regulated RNA processing, not necessarily a microprotein. https://pubmed.ncbi.nlm.nih.gov/42686912/
+- **Microglial energy:** Miller et al. (Nature Aging, September 2026) identified micro-MKKS63, a 63-amino-acid product reduced in postmortem Alzheimer disease tissue; its experimental loss impaired respiration in cultured human microglia. Human association and cell mechanism, not proof of disease causation or treatment. https://pubmed.ncbi.nlm.nih.gov/42736449/
+
+### Research questions
+Are these products altered in defined ageing macrophage populations? Does micro-MKKS63 affect NAD+/NADH balance or clearance? Can noncanonical peptides improve selective recognition while sparing healthy cells? Measure the protein product and its functional consequences, not simply abundance of conventional transcripts. No demonstrated link to CD38, CD47 or selenium.
+
+EVIDENCE: human tissue association, cultured human cells, mouse mechanism and proteomic discovery; no established clinical intervention.
+
+---
+
+## WAR-RESOLVE-001 | Restore selenium-dependent macrophage clearance
+
+### Summary
+Selenoprotein W (SELENOW), a dietary selenium-responsive protein, supports efferocytosis and active resolution of inflammation. The 11 December 2026 Science Advances paper links SELENOW -> Rac1 -> mTOR -> COX-1/PTGS1 -> PGD2-derived cyclopentenone prostaglandins (including Δ12-PGJ2) to macrophage function. Myeloid-specific Selenow deletion impaired recovery from DSS-induced colitis in mice; downstream Δ12-PGJ2 rescued recovery. Human UC tissue showed lower COX-1 expression, an association, not a supplementation trial.
+
+Primary: https://pubmed.ncbi.nlm.nih.gov/43171482/ ; free full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC13860250/
+
+This illustrates **Restore and Resolve**. The relationship to the GSDMD-TMEM106A inflammation amplifier is conceptual only: no direct interaction or CD38/NAD+/CD47 mechanism was established. Do not conflate PGD2/PGJ2 and 15-PGDH/PGE2 pathways, or infer that increasing systemic mTOR or all prostaglandins is beneficial.
+
+EVIDENCE: cell and conditional mouse genetic mechanism, animal rescue and human tissue association; no clinical proof of SELENOW-targeted treatment.
+
+---
+
+## WAR-BARRIER-001 | Protect the intestinal epithelium, but preserve selective cell removal
+
+### Summary
+GPX4 reduces lipid hydroperoxides and protects membranes against ferroptosis. Experimental selenium/GPX4 research in DSS colitis supports epithelial protection in cell and mouse systems (2024): https://pubmed.ncbi.nlm.nih.gov/39285673/ . This is separate from macrophage SELENOW-dependent clearance. No demonstrated human villus regrowth.
+
+**Counterexample:** SELENOI protects epithelial cells through ether-lipid homeostasis; its deletion impaired colonic regeneration but reduced tumour growth in experimental colon cancer. GPX4 overexpression did not rescue SELENOI-deficient ferroptosis in the reported model, suggesting a distinct route. Protecting healthy cells and protecting malignant cells are not necessarily the same goal. https://pmc.ncbi.nlm.nih.gov/articles/PMC11267378/
+
+### Human evidence and nutritional boundary
+- 2024 UK Biobank longitudinal association between low dietary selenium and IBS incidence; low-selenium mice had altered microbiota (including reduced Bifidobacterium and Akkermansia), visceral sensitivity, colonic damage and bile-related pathways. This is not a human IBS supplementation trial, nor is severe mouse colonic injury equivalent to human IBS. https://pubmed.ncbi.nlm.nih.gov/38896900/
+- 2023 UC RCT: 100 participants, adjunct to usual care, 200 micrograms/day selenomethionine for ten weeks; SCCAI clinical improvement 19/50 versus 3/50 on placebo. IL-17 decreased in the selenium arm; IL-10 did not differ significantly between arms. Not proof of endoscopic healing, long-term benefit, or efficacy in IBS or Crohn's disease. https://pubmed.ncbi.nlm.nih.gov/37525068/
+- 2020 report found increased SIRT1 gene expression, not a statistically significant PGC-1α increase. Matching design may overlap with 2023 trial; do not count as independent replication without trial-level checking. https://pubmed.ncbi.nlm.nih.gov/33204668/
+- Selenium deficiency correction is not high-dose supplementation. EFSA adult upper limit is 255 micrograms/day from all sources; high-dose long-term supplementation has raised glucose-safety concerns in some populations. https://doi.org/10.2903/j.efsa.2023.7704 ; https://pubmed.ncbi.nlm.nih.gov/17620655/ . No supplement dose recommendation.
+
+### Falsifiable next steps
+Measure selenium status, GPX4-dependent lipid oxidation, SELENOW-dependent clearance, barrier function, relevant microbiota/metabolites and CD38/NAD independently. Test interactions and opposing cancer/host-defence consequences. Do not infer a unified causal mechanism from these separate studies.
+
+EVIDENCE: human observational data, one small human UC intervention, animal/cell mechanisms and nutrient safety review. No human IBS therapeutic efficacy established.
+
+---
+
 ## WAR-RESEARCH-001 | Go Walkabout: falsifiable questions
 
 1. **Origin:** In human PDAC specimens, what proportion of IL-18 comes from malignant epithelial cells versus immune/stromal cells, and how does this vary by stage, subtype and KRAS treatment?
@@ -386,6 +445,7 @@ Can a strain-defined food or synbiotic support useful microbial enzymes and ecol
 For each new paper, record date, model/population, cell source, signalling arrow, measured outcome, intervention, adverse effects, evidence grade and a strongest alternative explanation. Maintain separate labels **Established in tested model / Supported association / Aletheia hypothesis / Contradictory evidence / Human clinical evidence**. Update the chain when a new paper contradicts it; don't preserve metaphors at the expense of biology.
 
 ## Change log
+- **2026-12-16, v0.8**: Broadened the project to Inhibit, Restore, Resolve; added WAR-PROTEOME-001, WAR-RESOLVE-001 and WAR-BARRIER-001. Primary records checked via publisher/PubMed/PMC (QUICK, not exhaustive); prior cards preserved. Human efficacy and mechanistic connections remain explicitly qualified. Owner authorised publication.
 - **2026-12-05, v0.7**: Added WAR-MICROBE-001: strain-specific Bacillus fermentation, alternative legume and seaweed substrates, gut germination, microbial signalling, PAI-1 bridge, safety counterevidence and provisional seaweed-yoghurt research concept. Owner authorised knowledge preservation; no clinical claim or published article changed.
 - **2026-12-04, v0.6**: Added WAR-NEURO-001 and WAR-MET-LACTATE-001, including stereochemistry, distinct afferent/efferent and spinal routes, opposing lactate effects and falsifiable CD38/NAD research questions. Authorised knowledge update; hypotheses remain provisional. No published article or clinical recommendation changed.
 - **2026-11-29, v0.5**: Bounded Go Walkabout adds WAR-REPAIR-003 (marrow/gut/denervation/GLP-1, redox cofactor and contrary PGE2 evidence).
