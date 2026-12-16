@@ -63,7 +63,8 @@ The app loads its Markdown library from `../knowledge/` when hosted. It also sup
 
 - [Original, source-traced Ageing War research](knowledge/aletheia-ageing-war-inhibit-the-inhibitors.md), added 18 November 2026. Compares senescence/SASP -> macrophage CD38 -> NAD+ decline with pancreatic-cancer IL-18 -> STAT1 -> tumour-cell CD47 -> macrophage immune evasion.
 - Explicitly preserves the opposite, immune-stimulating roles of IL-18 in other cancers, and the clinical blood-cell toxicity risk of broad CD47/SIRPα blockade.
-- Status: **knowledge-only** (v0.2.0): expanded PS-exposure and CD47 maturation/trafficking hypotheses, including safety counterevidence. No approved therapy, reader app, clinical claim, or personal medical file is implied.
+- Status: **knowledge-only** (v0.8, 16 December 2026): Inhibit, Restore, Resolve; preserves prior evidence and adds dark-proteome/RNA-fusion mechanisms, microglial bioenergetics, selenium-dependent clearance and epithelial protection, with explicit safety counterevidence. No approved therapy, reader app, clinical claim, or personal medical file is implied.
+- Companion article: [The Aging Battlefield — December 2026 revision](https://karstenevans.github.io/aletheia/aletheia-go/01-the-aging-battlefield.html).
 
 ## Metabolic Health Knowledge
 
